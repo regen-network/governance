@@ -1,0 +1,19 @@
+{
+  "messages": [
+    {
+      "@type": "/regen.ecocredit.marketplace.v1.MsgRemoveAllowedDenom",
+      "authority": "regen10d07y265gmmuvt4z0w9aw880jnsr700j9qceqh",
+      "denom": "ibc/334740505537E9894A64E8561030695016481830D7B36E6A9B6D13C608B55653"
+    },
+    {
+      "@type": "/regen.ecocredit.marketplace.v1.MsgRemoveAllowedDenom",
+      "authority": "regen10d07y265gmmuvt4z0w9aw880jnsr700j9qceqh",
+      "denom": "ibc/9B1FC3F80786ACDD1808854BCFD234AFB71471C3972FF3DE0E279AFD2D50FDE4"
+    }
+  ],
+  "metadata": "FORUM_POST_URL",
+  "deposit": "2000000000uregen",
+  "title": "Remove USDC.axl and USDC.grv from the marketplace currency list",
+  "summary": "Removes USDC.axl (ibc/334740505537E9894A64E8561030695016481830D7B36E6A9B6D13C608B55653, channel-48) and USDC.grv (ibc/9B1FC3F80786ACDD1808854BCFD234AFB71471C3972FF3DE0E279AFD2D50FDE4, channel-45) from the marketplace allowed denoms.\n\nAxelar governance (Axelar proposal 514, passed 6 December 2026) is discontinuing Axelar's integration with Regen. Holders have until 14 January 2027 to bridge assets back through app.axelar.network; after the integration is disabled, assets left on Regen can no longer be bridged through Axelar. USDC.grv's IBC client has already expired and no open sell orders use it.\n\nRemoval stops new sell orders in these currencies. It does not cancel or change existing sell orders and does not touch any balance: open USDC.axl orders can still be bought, updated and cancelled. Sellers should cancel or re-list them in another currency before 14 January 2027.\n\nCard payments (usdc) and REGEN are not affected.\n\nLong-form proposal: https://github.com/regen-network/governance/tree/main/proposals/2026-12-marketplace-remove-usdc-axl-grv",
+  "expedited": false
+}
