@@ -5,7 +5,7 @@ This proposal removes two currencies from the allow list of the ecocredit market
 - A Yes result means no new sell orders can be priced in USDC.axl or USDC.grv. Sell orders already open are not cancelled or changed, and no balances are touched.
 - A No result leaves both currencies on the list.
 
-Forum discussion: FORUM_POST_URL
+Forum discussion: https://forum.regen.network/t/urgent-stable-coin-channel-update/776
 
 ## Background
 
