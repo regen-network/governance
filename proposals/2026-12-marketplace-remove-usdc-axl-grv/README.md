@@ -30,7 +30,7 @@ Removing a currency from the allow list only stops new sell orders from being pr
 
 - **They can still be bought** in USDC.axl. Buying checks only that the payment matches the order's currency, not the allow list ([`msg_buy_direct.go`](https://github.com/regen-network/regen-ledger/blob/v7.4.0/x/ecocredit/marketplace/keeper/msg_buy_direct.go#L74-L84)).
 - **They can still be cancelled** by their seller ([`msg_cancel_sell_order.go`](https://github.com/regen-network/regen-ledger/blob/v7.4.0/x/ecocredit/marketplace/keeper/msg_cancel_sell_order.go#L12-L47)).
-- **They can still be updated**, except that a new price in USDC.axl is refused. The allow-list check applies only to a new price's currency ([`msg_update_sell_orders.go`](https://github.com/regen-network/regen-ledger/blob/v7.4.0/x/ecocredit/marketplace/keeper/msg_update_sell_orders.go#L74-L103)).
+- **They can be moved to another allowed currency, but not otherwise updated.** Every update must include a price ([`msg_update_sell_orders.go`, validation](https://github.com/regen-network/regen-ledger/blob/v7.4.0/x/ecocredit/marketplace/types/v1/msg_update_sell_orders.go#L45-L48)), and a price in USDC.axl is refused ([`msg_update_sell_orders.go`, allow-list check](https://github.com/regen-network/regen-ledger/blob/v7.4.0/x/ecocredit/marketplace/keeper/msg_update_sell_orders.go#L74-L103)). So the quantity or expiry of an order that stays in USDC.axl can no longer be changed.
 - **They stay open** until they sell out or are cancelled. Only expired orders are removed automatically ([`prune_sell_orders.go`](https://github.com/regen-network/regen-ledger/blob/v7.4.0/x/ecocredit/marketplace/keeper/prune_sell_orders.go#L15-L43)).
 
 There is a precedent: proposal 24 removed eEUR in 2023, and a sell order priced in eEUR is still open today.
@@ -40,7 +40,7 @@ This means the proposal does not protect sellers on its own. A USDC.axl order le
 ## What holders and sellers should do
 
 - If you hold USDC.axl, or any other asset that came to Regen through Axelar, send it back through [app.axelar.network](https://app.axelar.network) before 14 January 2027.
-- If you have sell orders priced in USDC.axl, cancel them or re-list the credits in another currency before then.
+- If you have sell orders priced in USDC.axl, change their currency before then. You can update an order's price to another allowed currency (for example REGEN), or cancel it and list the credits again. Updating keeps the same order, with the credits still in escrow.
 
 ## Timing
 
