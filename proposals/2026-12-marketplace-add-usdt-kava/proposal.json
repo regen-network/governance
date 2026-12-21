@@ -1,0 +1,16 @@
+{
+  "messages": [
+    {
+      "@type": "/regen.ecocredit.marketplace.v1.MsgAddAllowedDenom",
+      "authority": "regen10d07y265gmmuvt4z0w9aw880jnsr700j9qceqh",
+      "bank_denom": "ibc/<HOLD: hash not confirmed by a test transfer>",
+      "display_denom": "USDT.kava",
+      "exponent": 6
+    }
+  ],
+  "metadata": "FORUM_POST_URL",
+  "deposit": "2000000000uregen",
+  "title": "Add Kava USDT (USDT.kava) to the marketplace currency list",
+  "summary": "Adds USDT issued natively on Kava to the marketplace allowed denoms, so sellers can price ecocredits in it and buyers can pay with it.\n\n- Bank denom: ibc/<HOLD: hash not confirmed by a test transfer>, received over a direct Regen-Kava IBC channel (Regen side: <HOLD: channel number>). Base denom on Kava: erc20/tether/usdt.\n- Display denom: USDT.kava.\n- Exponent: 6.\n\nExisting sell orders, card payments (usdc) and REGEN are not affected.\n\nLong-form proposal: https://github.com/regen-network/governance/tree/main/proposals/2026-12-marketplace-add-usdt-kava",
+  "expedited": false
+}

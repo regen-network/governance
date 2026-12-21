@@ -1,0 +1,16 @@
+{
+  "messages": [
+    {
+      "@type": "/regen.ecocredit.marketplace.v1.MsgAddAllowedDenom",
+      "authority": "regen10d07y265gmmuvt4z0w9aw880jnsr700j9qceqh",
+      "bank_denom": "ibc/<HOLD: hash not confirmed by a test transfer>",
+      "display_denom": "USDC.inj",
+      "exponent": 6
+    }
+  ],
+  "metadata": "https://forum.regen.network/t/bringing-usdc-back-to-the-regen-marketplace-through-injective-the-path-and-what-has-to-be-true/778",
+  "deposit": "2000000000uregen",
+  "title": "Add Injective USDC (USDC.inj) to the marketplace currency list",
+  "summary": "Adds USDC issued natively on Injective to the marketplace allowed denoms, so sellers can price ecocredits in it and buyers can pay with it.\n\n- Bank denom: ibc/<HOLD: hash not confirmed by a test transfer>, received over the direct Regen-Injective IBC channel (Regen side: <HOLD: channel number>). Base denom on Injective: erc20:0xa00C59fF5a080D2b954d0c75e46E22a0c371235a.\n- Display denom: USDC.inj. The display name usdc is already used by the entry for card-priced listings, and display names must be unique.\n- Exponent: 6.\n\nExisting sell orders, card payments (usdc) and REGEN are not affected.\n\nLong-form proposal: https://github.com/regen-network/governance/tree/main/proposals/2026-12-marketplace-add-usdc-inj",
+  "expedited": false
+}
